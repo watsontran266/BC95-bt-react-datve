@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/* ================= LAYOUT ================= */
+
+.bookingMovie{
+    font-family: 'fontGame';
+}
+
+.screen{
+    border-bottom: 50px solid rgb(255, 159, 95);
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    width: 80%;
+    filter: drop-shadow(4px 30px 20px rgba(255, 255, 255, 0.5));
+}
+
+/* ================= GHẾ ================= */
+
+.ghe,
+.gheDuocChon,
+.gheDangChon {
+    width: 45px;
+    height: 35px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 3px solid orange;
+    font-size: 12px;
+    box-sizing: border-box;   /* ✅ QUAN TRỌNG */
+    cursor: pointer;
+}
+
+/* Ghế chưa đặt */
+.ghe {
+    background: white;
+    color: black;
+    font-size: medium;
+    
+}
+
+/* Ghế đã đặt */
+.gheDuocChon {
+    background: orange;
+    color: black;
+    cursor: not-allowed;
+    font-size: medium;
+    font-weight:500;
+}
+
+/* Ghế đang chọn */
+.gheDangChon {
+    background: rgb(109, 238, 109) !important;
+    color: black;
+    font-size: medium;
+    font-weight:500;
+}
+
+/* ================= HÀNG ================= */
+
+.rowNumber{
+    width: 45px;
+    height: 35px;
+    font-size: 30px;
+    color: yellow;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btnRemove {
+    color: red;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.btnRemove:hover {
+    transform: scale(1.5);      /* Phóng to */
+    color: #ff0000;
+    text-shadow: 0 0 8px red;   /* Glow nhẹ */
+}
