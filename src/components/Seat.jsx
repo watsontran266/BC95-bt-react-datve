@@ -8,12 +8,10 @@ const Seat = ({ seat }) => {
     (state) => state.seat
   );
 
-  // ✅ kiểm tra ghế đang chọn
   const isSelected = selectedSeats.find(
     (item) => item.soGhe === seat.soGhe
   );
 
-  // ✅ kiểm tra ghế đã đặt
   const isBooked = bookedSeats.find(
     (item) => item.soGhe === seat.soGhe
   );
